@@ -7,7 +7,7 @@ export function useCustomers() {
   const [statusFilter, setStatusFilter] = useState("All");
   const [sortConfig, setSortConfig] = useState({
     key: "name",
-    direction: "asc",
+    direction: "asc",// make acesnding
   });
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);

@@ -7,7 +7,7 @@ export default function App() {
         <h1 className="text-2xl font-semibold text-gray-800 mb-6">
           Customer List
         </h1>
-        <CustomerTable />
+        <CustomerTable />   
       </div>
     </div>
   );
